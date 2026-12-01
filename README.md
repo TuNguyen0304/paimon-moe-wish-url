@@ -6,9 +6,9 @@ A PowerShell utility for extracting the latest Genshin Impact wish-history URL f
 
 1. Open Wish History in Genshin Impact on Windows and wait for the page to load.
 2. Open the [web importer](https://paimon-moe.vercel.app/wish/import). Copy the displayed command and paste it into Windows PowerShell from any directory.
-3. The command downloads a pinned revision of this repository to a temporary file, verifies its SHA-256 and runs it. Paste the link it copies into the importer. The link contains a private session key.
+3. The command downloads a pinned copy of `Get-WishUrl.ps1`, verifies its SHA-256 and runs it. When the script confirms that it copied the link, paste it into the importer. The link contains a private session key.
 
-For manual review, open [Get-WishUrl.ps1](./Get-WishUrl.ps1) on GitHub.
+To review the exact script before running it, follow the GitHub source link beneath the command in the web importer.
 
 The script supports Global and China on PowerShell 5.1 and newer. It reads the local cache with your ordinary user permissions and validates the URL with the official game service.
 
